@@ -1,0 +1,25 @@
+{
+  "name": "apick-cafe-lead-finder",
+  "version": "1.0.0",
+  "description": "카페·디저트 매장 찾기 — 카페·디저트 업종 사업장을 지역별로 찾아 상태와 함께 목록으로 만듭니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "cafe-lead-finder": "bin/cafe-lead-finder.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/cafe-lead-finder.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "lead",
+    "franchise"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
